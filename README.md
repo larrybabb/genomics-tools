@@ -22,3 +22,7 @@ None yet. Scripts and utilities that aren't Claude skills will go in [tools](too
 - **A tool:** add a folder under `tools/` with a `README.md`.
 
 Then add a row to this page.
+
+## License
+
+[CC0 1.0](LICENSE). You can reuse anything here without asking or giving credit.
